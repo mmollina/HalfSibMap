@@ -1,4 +1,4 @@
-# HalfSibMap
+# HalfSibMap <img src="man/figures/logo.png" align="right" height="139" alt="HalfSibMap logo" />
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/mmollina/HalfSibMap/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mmollina/HalfSibMap/actions/workflows/R-CMD-check.yaml)
@@ -27,6 +27,14 @@ From offspring SNP dosages and the dam's genotype, HalfSibMap:
   probabilities); and
 - produces **maternal linkage maps**, with no-linkage or unresolved-phase
   intervals reported as gaps rather than as large centimorgan distances.
+
+<p align="center">
+  <img src="man/figures/maternal-inheritance.svg" width="560"
+       alt="Animated schematic: the mother's two homologs, unobserved fathers, and ten offspring coloured by the maternal homolog each inherited along a linkage group, with crossovers marked on the maternal linkage map." />
+  <br />
+  <sub>Reconstructed maternal inheritance: which of the mother's two homologs
+  each offspring carries along a linkage group (simplified).</sub>
+</p>
 
 The sharing states of the source-aware model are a *statistical* description of
 shared-haplotype tracts. They are not father identification, not pedigree
